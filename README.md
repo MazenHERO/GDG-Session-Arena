@@ -1,18 +1,27 @@
 # GDG Session Arena
 
-A self-contained classroom XP tracker for GDG AASTMT Cairo. Built with browser JavaScript modules and CSS. No installation, accounts, database, or build step is required for local use.
+Track participation during a GDG AASTMT Cairo workshop. Give XP when someone predicts an outcome, explains an idea, or fixes a bug. The class can follow the live leaderboard in a projector window while you manage scores on your screen.
 
 ## Run locally
 
-Install a current Node.js runtime, then run this from the project folder:
+With Git and Node.js installed, run:
 
 ```sh
+git clone https://github.com/MazenHERO/GDG-Session-Arena.git
+cd GDG-Session-Arena
 node server.mjs
 ```
 
-Open **http://127.0.0.1:4173**. Keep the terminal running while using the app. Stop it with Ctrl+C. `npm start` does the same thing. You do not need `npm install`.
+Open **http://127.0.0.1:4173**. Keep the terminal running while using the app. Stop it with Ctrl+C. If you already have the project folder, run `node server.mjs` from there. `npm start` does the same thing. The app uses browser JavaScript modules and CSS, with no package installation, build step, account, or database required.
 
 Use the same browser profile and address each time to keep accessing the same local data. A different address or port has separate browser storage. Export a JSON backup to transfer your data between the local and hosted versions, devices, browsers, or browser profiles.
+
+## Try a two-person session
+
+1. Start with an empty roster. Add **Salma** and press Enter, then add **Omar** the same way.
+2. Salma predicts what a piece of code will print. Give her **Prediction** (+1). Omar explains why it prints that value. Give him **Explanation** (+2).
+3. Open **Projector mode**. The leaderboard shows Omar first with 2 XP and Salma second with 1 XP.
+4. Back in the instructor window, give Salma **Explanation** (+2). Watch her move into first place with 3 XP in the projector window.
 
 ## Teaching workflow
 
